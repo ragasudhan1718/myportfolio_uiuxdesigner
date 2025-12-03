@@ -31,7 +31,7 @@ export default function Contact() {
   };
 
   const contactInfo = [
-    { icon: Mail, label: "Email", value: "hello@alexrivera.design" },
+    { icon: Mail, label: "Email", value: "hello@ragasudhan.design" },
     { icon: Phone, label: "Phone", value: "+1 (555) 123-4567" },
     { icon: MapPin, label: "Location", value: "San Francisco, CA" },
   ];
