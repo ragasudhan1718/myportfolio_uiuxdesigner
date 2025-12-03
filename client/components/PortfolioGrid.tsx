@@ -56,6 +56,7 @@ const projects = [
 
 export default function PortfolioGrid() {
   const [hoveredId, setHoveredId] = useState<number | null>(null);
+  const navigate = useNavigate();
 
   return (
     <section id="portfolio" className="py-20 px-4 sm:px-6 lg:px-8">
