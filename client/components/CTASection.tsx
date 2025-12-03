@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 export default function CTASection() {
   const socialLinks = [
-    { icon: Mail, href: "mailto:hello@alexrivera.design", label: "Email" },
+    { icon: Mail, href: "mailto:hello@ragasudhan.design", label: "Email" },
     { icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
     { icon: Twitter, href: "https://twitter.com", label: "Twitter" },
     { icon: Github, href: "https://github.com", label: "GitHub" },
