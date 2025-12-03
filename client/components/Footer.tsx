@@ -20,7 +20,7 @@ export default function Footer() {
               <div className="w-8 h-8 bg-gradient-to-r from-primary to-secondary rounded-lg flex items-center justify-center">
                 <span className="text-sm font-bold text-primary-foreground">R</span>
               </div>
-              <span className="font-bold text-foreground">Alex Rivera</span>
+              <span className="font-bold text-foreground">Ragasudhan</span>
             </div>
             <p className="text-foreground/60 text-sm">
               UI/UX Designer creating beautiful, functional digital experiences.
@@ -48,7 +48,7 @@ export default function Footer() {
           <div>
             <h3 className="font-semibold text-foreground mb-4">Get in Touch</h3>
             <p className="text-foreground/60 text-sm mb-2">
-              hello@alexrivera.design
+              hello@ragasudhan.design
             </p>
             <p className="text-foreground/60 text-sm">
               Available for freelance and full-time opportunities
@@ -60,7 +60,7 @@ export default function Footer() {
         <div className="border-t border-border pt-8">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
             <p className="text-foreground/50 text-sm">
-              © {currentYear} Alex Rivera. All rights reserved.
+              © {currentYear} Ragasudhan. All rights reserved.
             </p>
             <p className="text-foreground/50 text-sm">
               Designed and built with care
