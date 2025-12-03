@@ -1,0 +1,145 @@
+import { useState } from "react";
+import { ArrowUpRight } from "lucide-react";
+
+const projects = [
+  {
+    id: 1,
+    title: "Mobile Banking App",
+    category: "App Design",
+    description: "A modern banking app with intuitive transactions and security features",
+    image: "https://images.unsplash.com/photo-1556656793-08538906a9f8?w=600&h=400&fit=crop",
+    tags: ["Mobile", "UI/UX", "FinTech"],
+  },
+  {
+    id: 2,
+    title: "E-Commerce Platform",
+    category: "Web Design",
+    description: "High-converting e-commerce redesign with improved user engagement",
+    image: "https://images.unsplash.com/photo-1516321318423-f06f70570ec0?w=600&h=400&fit=crop",
+    tags: ["Web", "E-Commerce", "UX Strategy"],
+  },
+  {
+    id: 3,
+    title: "Fitness Tracking App",
+    category: "App Design",
+    description: "Engaging fitness application with real-time tracking and social features",
+    image: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&h=400&fit=crop",
+    tags: ["Mobile", "Health Tech", "Interaction"],
+  },
+  {
+    id: 4,
+    title: "Design System",
+    category: "Systems Design",
+    description: "Comprehensive design system with components and guidelines",
+    image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=400&fit=crop",
+    tags: ["Design System", "Components", "Documentation"],
+  },
+  {
+    id: 5,
+    title: "SaaS Dashboard",
+    category: "Dashboard Design",
+    description: "Analytics dashboard for data visualization and insights",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop",
+    tags: ["Dashboard", "Analytics", "B2B"],
+  },
+  {
+    id: 6,
+    title: "Travel Booking Site",
+    category: "Web Design",
+    description: "Beautiful travel booking experience with seamless interactions",
+    image: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=600&h=400&fit=crop",
+    tags: ["Web", "Travel", "Responsive"],
+  },
+];
+
+export default function PortfolioGrid() {
+  const [hoveredId, setHoveredId] = useState<number | null>(null);
+
+  return (
+    <section id="portfolio" className="py-20 px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto">
+        <div className="mb-16 animate-fade-in">
+          <h2 className="text-4xl sm:text-5xl font-bold mb-4">
+            Featured <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">Projects</span>
+          </h2>
+          <p className="text-foreground/60 text-lg max-w-2xl">
+            A selection of recent projects that showcase my design process, problem-solving skills, and attention to detail.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {projects.map((project, index) => (
+            <div
+              key={project.id}
+              className="group cursor-pointer animate-slide-up"
+              style={{ animationDelay: `${index * 0.1}s` }}
+              onMouseEnter={() => setHoveredId(project.id)}
+              onMouseLeave={() => setHoveredId(null)}
+            >
+              <div className="relative overflow-hidden rounded-xl bg-card border border-border transition-all duration-300 h-full flex flex-col">
+                {/* Image Container */}
+                <div className="relative overflow-hidden h-64 bg-muted">
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-card/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                </div>
+
+                {/* Content */}
+                <div className="p-6 flex-1 flex flex-col">
+                  <div className="mb-3">
+                    <span className="inline-block px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold">
+                      {project.category}
+                    </span>
+                  </div>
+
+                  <h3 className="text-xl font-bold mb-2 text-foreground group-hover:text-primary transition-colors duration-300">
+                    {project.title}
+                  </h3>
+
+                  <p className="text-foreground/60 text-sm mb-4 flex-1">
+                    {project.description}
+                  </p>
+
+                  {/* Tags */}
+                  <div className="flex flex-wrap gap-2 mb-4">
+                    {project.tags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="text-xs text-foreground/50 bg-muted px-2 py-1 rounded"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+
+                  {/* View Button */}
+                  <button className="flex items-center gap-2 text-primary font-semibold group/btn">
+                    <span>View Project</span>
+                    <ArrowUpRight
+                      size={16}
+                      className="transition-transform duration-300 group-hover/btn:translate-x-1 group-hover/btn:-translate-y-1"
+                    />
+                  </button>
+                </div>
+
+                {/* Hover Border Animation */}
+                <div className="absolute inset-0 rounded-xl pointer-events-none">
+                  <div
+                    className={`absolute inset-0 rounded-xl border-2 transition-all duration-300 ${
+                      hoveredId === project.id
+                        ? "border-primary shadow-lg shadow-primary/20"
+                        : "border-transparent"
+                    }`}
+                  ></div>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
