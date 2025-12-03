@@ -28,7 +28,7 @@ export default function CTASection() {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
             <a
-              href="mailto:hello@alexrivera.design"
+              href="mailto:ragasudhan1718@gmail.com"
               className="px-8 py-4 bg-gradient-to-r from-primary to-secondary text-primary-foreground rounded-lg font-semibold hover:shadow-2xl hover:shadow-primary/50 transition-all duration-300 transform hover:scale-105 inline-block"
             >
               Send Me an Email
