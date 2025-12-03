@@ -78,6 +78,7 @@ export default function PortfolioGrid() {
               style={{ animationDelay: `${index * 0.1}s` }}
               onMouseEnter={() => setHoveredId(project.id)}
               onMouseLeave={() => setHoveredId(null)}
+              onClick={() => project.link && navigate(project.link)}
             >
               <div className="relative overflow-hidden rounded-xl bg-card border border-border transition-all duration-300 h-full flex flex-col">
                 {/* Image Container */}
