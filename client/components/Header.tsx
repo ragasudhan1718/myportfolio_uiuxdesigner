@@ -38,11 +38,11 @@ export default function Header() {
             <div className="relative w-10 h-10 bg-gradient-to-r from-primary to-secondary rounded-lg flex items-center justify-center overflow-hidden">
               <div className="absolute inset-0 bg-gradient-to-r from-primary via-secondary to-primary opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               <span className="relative text-lg font-bold text-primary-foreground">
-                AR
+                R
               </span>
             </div>
             <span className="text-xl font-bold text-foreground hidden sm:inline">
-              Alex Rivera
+              Ragasudhan
             </span>
           </Link>
 
