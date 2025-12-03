@@ -6,11 +6,21 @@ export default function SkillsSection() {
     },
     {
       title: "Design Disciplines",
-      skills: ["UI Design", "UX Strategy", "Interaction Design", "Design Systems"],
+      skills: [
+        "UI Design",
+        "UX Strategy",
+        "Interaction Design",
+        "Design Systems",
+      ],
     },
     {
       title: "Specializations",
-      skills: ["Mobile Design", "Web Design", "App Design", "Responsive Design"],
+      skills: [
+        "Mobile Design",
+        "Web Design",
+        "App Design",
+        "Responsive Design",
+      ],
     },
     {
       title: "Process & Methods",
@@ -23,7 +33,10 @@ export default function SkillsSection() {
       <div className="max-w-7xl mx-auto">
         <div className="mb-16 text-center animate-fade-in">
           <h2 className="text-4xl sm:text-5xl font-bold mb-4">
-            Skills & <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">Expertise</span>
+            Skills &{" "}
+            <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+              Expertise
+            </span>
           </h2>
           <p className="text-foreground/60 text-lg max-w-2xl mx-auto">
             A comprehensive toolkit of design skills and methodologies
@@ -42,9 +55,14 @@ export default function SkillsSection() {
               </h3>
               <ul className="space-y-2">
                 {category.skills.map((skill) => (
-                  <li key={skill} className="text-foreground/70 text-sm flex items-center gap-2 group/item">
+                  <li
+                    key={skill}
+                    className="text-foreground/70 text-sm flex items-center gap-2 group/item"
+                  >
                     <span className="w-1.5 h-1.5 rounded-full bg-gradient-to-r from-primary to-secondary opacity-0 group-hover/item:opacity-100 transition-opacity duration-300"></span>
-                    <span className="group-hover/item:text-foreground transition-colors duration-300">{skill}</span>
+                    <span className="group-hover/item:text-foreground transition-colors duration-300">
+                      {skill}
+                    </span>
                   </li>
                 ))}
               </ul>

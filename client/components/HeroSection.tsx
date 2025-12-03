@@ -23,8 +23,14 @@ export default function HeroSection() {
       {/* Animated background elements */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute -top-40 -right-40 w-80 h-80 bg-primary/20 rounded-full blur-3xl animate-float"></div>
-        <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-secondary/20 rounded-full blur-3xl animate-float" style={{ animationDelay: "1s" }}></div>
-        <div className="absolute top-1/2 left-1/3 w-96 h-96 bg-accent/10 rounded-full blur-3xl animate-float" style={{ animationDelay: "2s" }}></div>
+        <div
+          className="absolute -bottom-40 -left-40 w-80 h-80 bg-secondary/20 rounded-full blur-3xl animate-float"
+          style={{ animationDelay: "1s" }}
+        ></div>
+        <div
+          className="absolute top-1/2 left-1/3 w-96 h-96 bg-accent/10 rounded-full blur-3xl animate-float"
+          style={{ animationDelay: "2s" }}
+        ></div>
       </div>
 
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -42,11 +48,19 @@ export default function HeroSection() {
             </span>
           </h1>
 
-          <p className="text-xl text-foreground/70 mb-12 animate-slide-up" style={{ animationDelay: "0.2s" }}>
-            I craft beautiful, intuitive digital experiences that users love. With a passion for design and years of experience, I turn ideas into reality through thoughtful UX and stunning visuals.
+          <p
+            className="text-xl text-foreground/70 mb-12 animate-slide-up"
+            style={{ animationDelay: "0.2s" }}
+          >
+            I craft beautiful, intuitive digital experiences that users love.
+            With a passion for design and years of experience, I turn ideas into
+            reality through thoughtful UX and stunning visuals.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 lg:justify-start justify-center animate-slide-up" style={{ animationDelay: "0.4s" }}>
+          <div
+            className="flex flex-col sm:flex-row gap-4 lg:justify-start justify-center animate-slide-up"
+            style={{ animationDelay: "0.4s" }}
+          >
             <a
               href="#portfolio"
               className="px-8 py-4 bg-gradient-to-r from-primary to-secondary text-primary-foreground rounded-lg font-semibold hover:shadow-2xl hover:shadow-primary/50 transition-all duration-300 transform hover:scale-105 inline-block"
@@ -62,7 +76,10 @@ export default function HeroSection() {
           </div>
         </div>
 
-        <div className="flex justify-center lg:justify-end animate-slide-up" style={{ animationDelay: "0.3s" }}>
+        <div
+          className="flex justify-center lg:justify-end animate-slide-up"
+          style={{ animationDelay: "0.3s" }}
+        >
           <div className="relative">
             <div className="absolute inset-0 bg-gradient-to-r from-primary to-secondary rounded-2xl blur-xl opacity-50"></div>
             <img

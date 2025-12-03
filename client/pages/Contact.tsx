@@ -13,7 +13,7 @@ export default function Contact() {
   });
 
   const handleInputChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
   ) => {
     const { name, value } = e.target;
     setFormData((prev) => ({
@@ -50,10 +50,17 @@ export default function Contact() {
       <section className="pt-32 pb-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-5xl sm:text-6xl font-bold mb-6 animate-slide-up">
-            Get in <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">Touch</span>
+            Get in{" "}
+            <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+              Touch
+            </span>
           </h1>
-          <p className="text-xl text-foreground/60 max-w-2xl animate-slide-up" style={{ animationDelay: "0.1s" }}>
-            I'd love to hear about your project. Let's create something amazing together.
+          <p
+            className="text-xl text-foreground/60 max-w-2xl animate-slide-up"
+            style={{ animationDelay: "0.1s" }}
+          >
+            I'd love to hear about your project. Let's create something amazing
+            together.
           </p>
         </div>
       </section>
@@ -65,13 +72,17 @@ export default function Contact() {
             {/* Contact Information */}
             <div className="lg:col-span-1">
               <h2 className="text-2xl font-bold mb-8">Contact Info</h2>
-              
+
               {/* Contact Details */}
               <div className="space-y-6 mb-12">
                 {contactInfo.map((info, index) => {
                   const Icon = info.icon;
                   return (
-                    <div key={index} className="animate-slide-up" style={{ animationDelay: `${index * 0.1}s` }}>
+                    <div
+                      key={index}
+                      className="animate-slide-up"
+                      style={{ animationDelay: `${index * 0.1}s` }}
+                    >
                       <div className="flex items-start gap-4">
                         <div className="p-3 bg-primary/10 rounded-lg mt-1">
                           <Icon size={20} className="text-primary" />
@@ -90,7 +101,9 @@ export default function Contact() {
 
               {/* Social Links */}
               <div>
-                <h3 className="font-semibold text-foreground mb-4">Follow Me</h3>
+                <h3 className="font-semibold text-foreground mb-4">
+                  Follow Me
+                </h3>
                 <div className="flex gap-4">
                   {socialLinks.map((social) => {
                     const Icon = social.icon;
@@ -103,7 +116,10 @@ export default function Contact() {
                         className="p-3 bg-card border border-border rounded-lg hover:bg-primary/20 hover:border-primary transition-all duration-300 transform hover:scale-110"
                         title={social.label}
                       >
-                        <Icon size={20} className="text-foreground/70 hover:text-primary" />
+                        <Icon
+                          size={20}
+                          className="text-foreground/70 hover:text-primary"
+                        />
                       </a>
                     );
                   })}
@@ -115,11 +131,14 @@ export default function Contact() {
             <div className="lg:col-span-2">
               <div className="bg-card border border-border rounded-xl p-8 animate-fade-in">
                 <h2 className="text-2xl font-bold mb-6">Send Me a Message</h2>
-                
+
                 <form onSubmit={handleSubmit} className="space-y-6">
                   {/* Name */}
                   <div>
-                    <label htmlFor="name" className="block text-sm font-medium mb-2">
+                    <label
+                      htmlFor="name"
+                      className="block text-sm font-medium mb-2"
+                    >
                       Your Name
                     </label>
                     <input
@@ -136,7 +155,10 @@ export default function Contact() {
 
                   {/* Email */}
                   <div>
-                    <label htmlFor="email" className="block text-sm font-medium mb-2">
+                    <label
+                      htmlFor="email"
+                      className="block text-sm font-medium mb-2"
+                    >
                       Your Email
                     </label>
                     <input
@@ -153,7 +175,10 @@ export default function Contact() {
 
                   {/* Subject */}
                   <div>
-                    <label htmlFor="subject" className="block text-sm font-medium mb-2">
+                    <label
+                      htmlFor="subject"
+                      className="block text-sm font-medium mb-2"
+                    >
                       Subject
                     </label>
                     <input
@@ -170,7 +195,10 @@ export default function Contact() {
 
                   {/* Message */}
                   <div>
-                    <label htmlFor="message" className="block text-sm font-medium mb-2">
+                    <label
+                      htmlFor="message"
+                      className="block text-sm font-medium mb-2"
+                    >
                       Message
                     </label>
                     <textarea
@@ -195,7 +223,8 @@ export default function Contact() {
                 </form>
 
                 <p className="text-sm text-foreground/50 mt-4">
-                  I'll get back to you as soon as possible, typically within 24 hours.
+                  I'll get back to you as soon as possible, typically within 24
+                  hours.
                 </p>
               </div>
             </div>

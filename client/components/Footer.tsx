@@ -18,7 +18,9 @@ export default function Footer() {
           <div>
             <div className="flex items-center gap-2 mb-2">
               <div className="w-8 h-8 bg-gradient-to-r from-primary to-secondary rounded-lg flex items-center justify-center">
-                <span className="text-sm font-bold text-primary-foreground">R</span>
+                <span className="text-sm font-bold text-primary-foreground">
+                  R
+                </span>
               </div>
               <span className="font-bold text-foreground">Ragasudhan</span>
             </div>

@@ -7,8 +7,10 @@ const projects = [
     id: 1,
     title: "Easy Easy",
     category: "App Design",
-    description: "A modern coding education platform with intuitive learning experiences",
-    image: "https://cdn.builder.io/o/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F40c4043be8db4d4997c2f8c062acc5e5?alt=media&token=8ec9c617-d685-4f7b-a35c-79a73b960c3e&apiKey=61dacd5c91b34b0ba55d4b6c49c26bc5",
+    description:
+      "A modern coding education platform with intuitive learning experiences",
+    image:
+      "https://cdn.builder.io/o/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F40c4043be8db4d4997c2f8c062acc5e5?alt=media&token=8ec9c617-d685-4f7b-a35c-79a73b960c3e&apiKey=61dacd5c91b34b0ba55d4b6c49c26bc5",
     tags: ["Web", "Education", "UI/UX"],
     link: "/project/easy-easy",
   },
@@ -16,16 +18,20 @@ const projects = [
     id: 2,
     title: "E-Commerce Platform",
     category: "Web Design",
-    description: "High-converting e-commerce redesign with improved user engagement",
-    image: "https://images.unsplash.com/photo-1516321318423-f06f70570ec0?w=600&h=400&fit=crop",
+    description:
+      "High-converting e-commerce redesign with improved user engagement",
+    image:
+      "https://images.unsplash.com/photo-1516321318423-f06f70570ec0?w=600&h=400&fit=crop",
     tags: ["Web", "E-Commerce", "UX Strategy"],
   },
   {
     id: 3,
     title: "Fitness Tracking App",
     category: "App Design",
-    description: "Engaging fitness application with real-time tracking and social features",
-    image: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&h=400&fit=crop",
+    description:
+      "Engaging fitness application with real-time tracking and social features",
+    image:
+      "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&h=400&fit=crop",
     tags: ["Mobile", "Health Tech", "Interaction"],
   },
   {
@@ -33,7 +39,8 @@ const projects = [
     title: "Design System",
     category: "Systems Design",
     description: "Comprehensive design system with components and guidelines",
-    image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=400&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=400&fit=crop",
     tags: ["Design System", "Components", "Documentation"],
   },
   {
@@ -41,15 +48,18 @@ const projects = [
     title: "SaaS Dashboard",
     category: "Dashboard Design",
     description: "Analytics dashboard for data visualization and insights",
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop",
     tags: ["Dashboard", "Analytics", "B2B"],
   },
   {
     id: 6,
     title: "Travel Booking Site",
     category: "Web Design",
-    description: "Beautiful travel booking experience with seamless interactions",
-    image: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=600&h=400&fit=crop",
+    description:
+      "Beautiful travel booking experience with seamless interactions",
+    image:
+      "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=600&h=400&fit=crop",
     tags: ["Web", "Travel", "Responsive"],
   },
 ];
@@ -63,10 +73,14 @@ export default function PortfolioGrid() {
       <div className="max-w-7xl mx-auto">
         <div className="mb-16 animate-fade-in">
           <h2 className="text-4xl sm:text-5xl font-bold mb-4">
-            Featured <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">Projects</span>
+            Featured{" "}
+            <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+              Projects
+            </span>
           </h2>
           <p className="text-foreground/60 text-lg max-w-2xl">
-            A selection of recent projects that showcase my design process, problem-solving skills, and attention to detail.
+            A selection of recent projects that showcase my design process,
+            problem-solving skills, and attention to detail.
           </p>
         </div>
 

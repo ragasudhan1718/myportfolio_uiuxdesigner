@@ -24,43 +24,59 @@ export default function ProjectDetail() {
       mockupScreens: [
         {
           title: "Weather Dashboard",
-          description: "Main weather dashboard displaying current conditions, temperature, and soil moisture information.",
-          image: "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fab2dae8900e0428baf0800a4e3da60ca?format=webp&width=800",
+          description:
+            "Main weather dashboard displaying current conditions, temperature, and soil moisture information.",
+          image:
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fab2dae8900e0428baf0800a4e3da60ca?format=webp&width=800",
         },
         {
           title: "Mobile App Interface",
-          description: "Clean mobile interface with easy-to-read weather data and forecast information.",
-          image: "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F7406a3e067be42cd8b32a1d1f06d331e?format=webp&width=800",
+          description:
+            "Clean mobile interface with easy-to-read weather data and forecast information.",
+          image:
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F7406a3e067be42cd8b32a1d1f06d331e?format=webp&width=800",
         },
         {
           title: "Offline Mode",
-          description: "Offline capability showing last updated data to ensure farmers have access even without connectivity.",
-          image: "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fa40ee7350ef24eb2b288d0de69f2d1d0?format=webp&width=800",
+          description:
+            "Offline capability showing last updated data to ensure farmers have access even without connectivity.",
+          image:
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fa40ee7350ef24eb2b288d0de69f2d1d0?format=webp&width=800",
         },
         {
           title: "Design System & Components",
-          description: "Comprehensive design system with reusable components, typography, and color palette guidelines.",
-          image: "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F72421e60fdb7404cbbd9b10fd9d9e9f9?format=webp&width=800",
+          description:
+            "Comprehensive design system with reusable components, typography, and color palette guidelines.",
+          image:
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F72421e60fdb7404cbbd9b10fd9d9e9f9?format=webp&width=800",
         },
         {
           title: "UX Strategy Overview",
-          description: "User research findings and UX goals that guided the design process and problem-solving approach.",
-          image: "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F8c6b33b07dd74fed91a83cf04d50b7b3?format=webp&width=800",
+          description:
+            "User research findings and UX goals that guided the design process and problem-solving approach.",
+          image:
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F8c6b33b07dd74fed91a83cf04d50b7b3?format=webp&width=800",
         },
         {
           title: "Interactive Prototypes",
-          description: "Interactive prototypes and wireframes showing the complete user journey and interaction patterns.",
-          image: "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F2af2908530084ecf8c3e2c9dc2c6b841?format=webp&width=800",
+          description:
+            "Interactive prototypes and wireframes showing the complete user journey and interaction patterns.",
+          image:
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F2af2908530084ecf8c3e2c9dc2c6b841?format=webp&width=800",
         },
         {
           title: "Settings & Customization",
-          description: "User settings panel allowing customization of theme, language, notifications, and location preferences.",
-          image: "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F5314d7bc464b4f4ab8c6009a1d64cbec?format=webp&width=800",
+          description:
+            "User settings panel allowing customization of theme, language, notifications, and location preferences.",
+          image:
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F5314d7bc464b4f4ab8c6009a1d64cbec?format=webp&width=800",
         },
         {
           title: "Final Settings Interface",
-          description: "Polished settings interface with intuitive navigation and comprehensive user control options.",
-          image: "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F79496fbf8bd14404a855c99f84d747eb?format=webp&width=800",
+          description:
+            "Polished settings interface with intuitive navigation and comprehensive user control options.",
+          image:
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F79496fbf8bd14404a855c99f84d747eb?format=webp&width=800",
         },
       ],
       images: [
@@ -167,7 +183,9 @@ export default function ProjectDetail() {
             <h3 className="text-sm font-semibold text-foreground/60 uppercase mb-2">
               Client
             </h3>
-            <p className="text-xl font-bold text-foreground">{project.client}</p>
+            <p className="text-xl font-bold text-foreground">
+              {project.client}
+            </p>
           </div>
           <div>
             <h3 className="text-sm font-semibold text-foreground/60 uppercase mb-2">
@@ -247,7 +265,8 @@ export default function ProjectDetail() {
                 Design Mockups
               </h2>
               <p className="text-lg text-foreground/70 mb-12">
-                Explore the complete design of the application with detailed mockups and screen designs.
+                Explore the complete design of the application with detailed
+                mockups and screen designs.
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -297,7 +316,10 @@ export default function ProjectDetail() {
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-transparent via-primary/5 to-transparent">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-6">
-            Interested in Working <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">Together?</span>
+            Interested in Working{" "}
+            <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+              Together?
+            </span>
           </h2>
           <p className="text-lg text-foreground/70 mb-8 max-w-2xl mx-auto">
             Let's discuss how I can help bring your vision to life.
