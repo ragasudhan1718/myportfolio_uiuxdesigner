@@ -48,7 +48,7 @@ export default function Footer() {
           <div>
             <h3 className="font-semibold text-foreground mb-4">Get in Touch</h3>
             <p className="text-foreground/60 text-sm mb-2">
-              hello@ragasudhan.design
+              ragasudhan1718@gmail.com
             </p>
             <p className="text-foreground/60 text-sm">
               Available for freelance and full-time opportunities
