@@ -21,6 +21,48 @@ export default function ProjectDetail() {
         "I designed a clean, progressive learning interface with simplified navigation, interactive code examples, and a modern gradient-based design system. The platform now features a smooth onboarding experience and gamified learning elements.",
       image:
         "https://cdn.builder.io/o/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F40c4043be8db4d4997c2f8c062acc5e5?alt=media&token=8ec9c617-d685-4f7b-a35c-79a73b960c3e&apiKey=61dacd5c91b34b0ba55d4b6c49c26bc5",
+      mockupScreens: [
+        {
+          title: "Weather Dashboard",
+          description: "Main weather dashboard displaying current conditions, temperature, and soil moisture information.",
+          image: "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fab2dae8900e0428baf0800a4e3da60ca?format=webp&width=800",
+        },
+        {
+          title: "Mobile App Interface",
+          description: "Clean mobile interface with easy-to-read weather data and forecast information.",
+          image: "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F7406a3e067be42cd8b32a1d1f06d331e?format=webp&width=800",
+        },
+        {
+          title: "Offline Mode",
+          description: "Offline capability showing last updated data to ensure farmers have access even without connectivity.",
+          image: "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fa40ee7350ef24eb2b288d0de69f2d1d0?format=webp&width=800",
+        },
+        {
+          title: "Design System & Components",
+          description: "Comprehensive design system with reusable components, typography, and color palette guidelines.",
+          image: "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F72421e60fdb7404cbbd9b10fd9d9e9f9?format=webp&width=800",
+        },
+        {
+          title: "UX Strategy Overview",
+          description: "User research findings and UX goals that guided the design process and problem-solving approach.",
+          image: "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F8c6b33b07dd74fed91a83cf04d50b7b3?format=webp&width=800",
+        },
+        {
+          title: "Interactive Prototypes",
+          description: "Interactive prototypes and wireframes showing the complete user journey and interaction patterns.",
+          image: "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F2af2908530084ecf8c3e2c9dc2c6b841?format=webp&width=800",
+        },
+        {
+          title: "Settings & Customization",
+          description: "User settings panel allowing customization of theme, language, notifications, and location preferences.",
+          image: "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F5314d7bc464b4f4ab8c6009a1d64cbec?format=webp&width=800",
+        },
+        {
+          title: "Final Settings Interface",
+          description: "Polished settings interface with intuitive navigation and comprehensive user control options.",
+          image: "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F79496fbf8bd14404a855c99f84d747eb?format=webp&width=800",
+        },
+      ],
       images: [
         "https://cdn.builder.io/o/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F40c4043be8db4d4997c2f8c062acc5e5?alt=media&token=8ec9c617-d685-4f7b-a35c-79a73b960c3e&apiKey=61dacd5c91b34b0ba55d4b6c49c26bc5",
       ],
