@@ -4,11 +4,12 @@ import { ArrowUpRight } from "lucide-react";
 const projects = [
   {
     id: 1,
-    title: "Mobile Banking App",
+    title: "Easy Easy",
     category: "App Design",
-    description: "A modern banking app with intuitive transactions and security features",
-    image: "https://images.unsplash.com/photo-1556656793-08538906a9f8?w=600&h=400&fit=crop",
-    tags: ["Mobile", "UI/UX", "FinTech"],
+    description: "A modern coding education platform with intuitive learning experiences",
+    image: "https://cdn.builder.io/o/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F40c4043be8db4d4997c2f8c062acc5e5?alt=media&token=8ec9c617-d685-4f7b-a35c-79a73b960c3e&apiKey=61dacd5c91b34b0ba55d4b6c49c26bc5",
+    tags: ["Web", "Education", "UI/UX"],
+    link: "/project/easy-easy",
   },
   {
     id: 2,
