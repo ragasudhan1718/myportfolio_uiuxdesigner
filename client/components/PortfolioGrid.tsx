@@ -26,13 +26,14 @@ const projects = [
   },
   {
     id: 3,
-    title: "Fitness Tracking App",
-    category: "App Design",
+    title: "Branding",
+    category: "Branding Design",
     description:
-      "Engaging fitness application with real-time tracking and social features",
+      "Complete branding system with multiple visual directions and cohesive design language",
     image:
-      "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&h=400&fit=crop",
-    tags: ["Mobile", "Health Tech", "Interaction"],
+      "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F6404304a62f54b8ab35cb7e3e93b1689?format=webp&width=800",
+    tags: ["Branding", "Visual Identity", "Design System"],
+    link: "/project/branding",
   },
   {
     id: 4,
