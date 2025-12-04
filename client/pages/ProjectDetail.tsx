@@ -171,26 +171,12 @@ export default function ProjectDetail() {
 
       {/* Project Details */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-primary/5 to-transparent">
-        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-4 gap-12 mb-20">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 mb-20">
           <div>
             <h3 className="text-sm font-semibold text-foreground/60 uppercase mb-2">
               Year
             </h3>
             <p className="text-xl font-bold text-foreground">{project.year}</p>
-          </div>
-          <div>
-            <h3 className="text-sm font-semibold text-foreground/60 uppercase mb-2">
-              Client
-            </h3>
-            <p className="text-xl font-bold text-foreground">
-              {project.client}
-            </p>
-          </div>
-          <div>
-            <h3 className="text-sm font-semibold text-foreground/60 uppercase mb-2">
-              Role
-            </h3>
-            <p className="text-xl font-bold text-foreground">{project.role}</p>
           </div>
           <div>
             <h3 className="text-sm font-semibold text-foreground/60 uppercase mb-2">
