@@ -36,31 +36,33 @@ const projects = [
   },
   {
     id: 4,
-    title: "Design System",
-    category: "Systems Design",
-    description: "Comprehensive design system with components and guidelines",
+    title: "Login Page Design",
+    category: "App Design",
+    description: "Secure and intuitive authentication interface with form validation",
     image:
-      "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=400&fit=crop",
-    tags: ["Design System", "Components", "Documentation"],
+      "https://cdn.builder.io/o/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F1ff01ce65d7b4144b274e8c332be869a?alt=media&token=70804565-1537-4ce1-a432-984e14cad36e&apiKey=61dacd5c91b34b0ba55d4b6c49c26bc5",
+    tags: ["Authentication", "UI Design", "Security"],
+    link: "/project/login-page",
   },
   {
     id: 5,
-    title: "SaaS Dashboard",
-    category: "Dashboard Design",
-    description: "Analytics dashboard for data visualization and insights",
+    title: "Fin Converter (MT-MX)",
+    category: "Web App",
+    description: "File conversion tool for financial data transformation",
     image:
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop",
-    tags: ["Dashboard", "Analytics", "B2B"],
+      "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Ffe1001e95f8149c0aea68c68d1be6c3a?format=webp&width=800",
+    tags: ["Web App", "Conversion", "File Management"],
+    link: "/project/fin-converter",
   },
   {
     id: 6,
-    title: "Travel Booking Site",
-    category: "Web Design",
-    description:
-      "Beautiful travel booking experience with seamless interactions",
+    title: "Internet Banking Dashboard",
+    category: "Financial App",
+    description: "Comprehensive banking interface for loan management and tracking",
     image:
-      "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=600&h=400&fit=crop",
-    tags: ["Web", "Travel", "Responsive"],
+      "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F0dd0b5f1f993473e9ec3ee6e73ec441d?format=webp&width=800",
+    tags: ["Finance", "Dashboard", "UX Design"],
+    link: "/project/internet-banking",
   },
 ];
 
