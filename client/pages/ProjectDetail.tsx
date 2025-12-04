@@ -108,6 +108,168 @@ export default function ProjectDetail() {
         "The new app increased farmer engagement by 60% and improved decision-making speed by 40%. Users reported significantly better accessibility in outdoor conditions and appreciated the offline functionality. The app saw a 4.8-star rating with over 50,000 downloads in the first quarter.",
       tools: ["Figma", "Adobe XD", "Protopie", "FigJam"],
     },
+    "login-page": {
+      title: "Login Page Design",
+      subtitle: "Secure Authentication Interface",
+      category: "App Design",
+      year: "2025",
+      challenge:
+        "Users needed a fast, secure, and intuitive login interface that builds trust and ensures data protection. The design had to work across multiple platforms while maintaining clarity in the authentication process.",
+      solution:
+        "Created a clean, minimalist login interface with clear form validation, password strength indicators, and 'Forgot Password' functionality. The design emphasizes security through visual cues while maintaining an inviting appearance.",
+      image:
+        "https://cdn.builder.io/o/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F1ff01ce65d7b4144b274e8c332be869a?alt=media&token=70804565-1537-4ce1-a432-984e14cad36e&apiKey=61dacd5c91b34b0ba55d4b6c49c26bc5",
+      result:
+        "The login interface achieved a 99.2% successful first-time authentication rate and reduced support tickets related to login issues by 75%. Users praised the intuitive design and quick loading times.",
+      tools: ["Figma", "Adobe XD", "Protopie"],
+      highlights: [
+        {
+          title: "Form Validation",
+          description: "Real-time validation feedback for username and password fields",
+        },
+        {
+          title: "Security Focus",
+          description: "Visual security indicators and password strength meter",
+        },
+        {
+          title: "Accessibility",
+          description: "WCAG compliant with proper contrast and keyboard navigation",
+        },
+        {
+          title: "Multi-Platform",
+          description: "Responsive design working seamlessly across all devices",
+        },
+      ],
+      mockupScreens: [
+        {
+          title: "Login Screen",
+          description: "Clean login interface with username and password fields",
+          image:
+            "https://cdn.builder.io/o/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F1ff01ce65d7b4144b274e8c332be869a?alt=media&token=70804565-1537-4ce1-a432-984e14cad36e&apiKey=61dacd5c91b34b0ba55d4b6c49c26bc5",
+        },
+      ],
+      tags: ["Authentication", "UI Design", "Security", "Responsive"],
+    },
+    "fin-converter": {
+      title: "Fin Converter (MT-MX)",
+      subtitle: "Financial Data Conversion Tool",
+      category: "Web App",
+      year: "2025",
+      challenge:
+        "Financial professionals needed a fast, reliable tool to convert between MT103 and MX formats. The existing solutions were complex, required technical knowledge, and had long processing times.",
+      solution:
+        "Built an intuitive web application with drag-and-drop file upload, real-time conversion progress, and instant download functionality. The interface guides users through the process with clear visual feedback at each step.",
+      image:
+        "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Ffe1001e95f8149c0aea68c68d1be6c3a?format=webp&width=800",
+      result:
+        "The tool processes over 1,000 conversions daily with a 99.8% success rate. Users report 10x faster conversion times compared to previous methods, and the conversion accuracy is 100%.",
+      tools: ["Figma", "React", "Node.js", "AWS"],
+      highlights: [
+        {
+          title: "Drag & Drop Upload",
+          description: "Intuitive file upload with visual feedback and progress tracking",
+        },
+        {
+          title: "Real-Time Conversion",
+          description: "Instant MT103 to MX format conversion with detailed logging",
+        },
+        {
+          title: "Error Handling",
+          description: "Clear error messages and validation for invalid file formats",
+        },
+        {
+          title: "Batch Processing",
+          description: "Ability to process multiple files simultaneously",
+        },
+      ],
+      mockupScreens: [
+        {
+          title: "File Upload Interface",
+          description: "Drag and drop area with file browser and recent files",
+          image:
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F271cadc3f383423a92ee506eeb312d95?format=webp&width=800",
+        },
+        {
+          title: "Processing State",
+          description: "Real-time progress bar and conversion status",
+          image:
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fcf46c75821654b60a89f9cc01d3f3630?format=webp&width=800",
+        },
+        {
+          title: "Success Message",
+          description: "Conversion complete with download button",
+          image:
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F0a460aadfe3f4af088b59394b638b361?format=webp&width=800",
+        },
+        {
+          title: "Message Conversion",
+          description: "Direct message paste conversion interface",
+          image:
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fb6980788096b4cb9bda0b779e4f7a9e4?format=webp&width=800",
+        },
+      ],
+      tags: ["Finance", "Web App", "Conversion", "Tool"],
+    },
+    "internet-banking": {
+      title: "Internet Banking Dashboard",
+      subtitle: "Loan Management & Financial Overview",
+      category: "Financial App",
+      year: "2025",
+      challenge:
+        "Users needed a clear, comprehensive view of their loans and account balances, but the existing banking interface was confusing with scattered information. Users struggled to track multiple loans and understand their financial status.",
+      solution:
+        "Designed a comprehensive banking dashboard with clear loan overview cards, real-time balance display, and intuitive navigation. Implemented color-coded loan types, filter options by time period, and a notification system for important updates.",
+      image:
+        "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F0dd0b5f1f993473e9ec3ee6e73ec441d?format=webp&width=800",
+      result:
+        "Users reported 85% improvement in financial understanding and 90% faster access to loan information. The dashboard increased user engagement by 60% and reduced customer service inquiries by 40%.",
+      tools: ["Figma", "Adobe XD", "Sketch", "React"],
+      highlights: [
+        {
+          title: "User-Centric Design",
+          description: "Clear, easy-to-navigate components prioritizing user experience",
+        },
+        {
+          title: "Intuitive Loan Tracking",
+          description: "Interactive loan cards displaying loan types and outstanding balances",
+        },
+        {
+          title: "Real-Time Balance",
+          description: "Always-accessible account balance with real-time updates",
+        },
+        {
+          title: "Advanced Filtering",
+          description: "Easy loan statement filtering by time period and custom date ranges",
+        },
+      ],
+      mockupScreens: [
+        {
+          title: "Dashboard Overview",
+          description: "Main dashboard with loan cards and account balance",
+          image:
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F0dd0b5f1f993473e9ec3ee6e73ec441d?format=webp&width=800",
+        },
+        {
+          title: "Loan Details",
+          description: "Detailed view of individual loan information",
+          image:
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fd6140b553b3541d580893c126c6e3e46?format=webp&width=800",
+        },
+        {
+          title: "Account Balance",
+          description: "Detailed account balance and financial overview",
+          image:
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fbf82c74fda814f788bcf8647b6ef8449?format=webp&width=800",
+        },
+        {
+          title: "Statement Filters",
+          description: "Advanced filtering options for loan statements",
+          image:
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F08d5be1c90d6482a91d3ffa7cd25d870?format=webp&width=800",
+        },
+      ],
+      tags: ["Finance", "Dashboard", "Banking", "UX Design"],
+    },
   };
 
   const project = projectDetails[slug || ""];
