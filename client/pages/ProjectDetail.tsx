@@ -269,24 +269,28 @@ export default function ProjectDetail() {
           description: "Main dashboard with loan cards and account balance",
           image:
             "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F0dd0b5f1f993473e9ec3ee6e73ec441d?format=webp&width=800",
+          type: "desktop",
         },
         {
           title: "Loan Details",
           description: "Detailed view of individual loan information",
           image:
             "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fd6140b553b3541d580893c126c6e3e46?format=webp&width=800",
+          type: "desktop",
         },
         {
           title: "Account Balance",
           description: "Detailed account balance and financial overview",
           image:
             "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fbf82c74fda814f788bcf8647b6ef8449?format=webp&width=800",
+          type: "desktop",
         },
         {
           title: "Statement Filters",
           description: "Advanced filtering options for loan statements",
           image:
             "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F08d5be1c90d6482a91d3ffa7cd25d870?format=webp&width=800",
+          type: "desktop",
         },
       ],
       tags: ["Finance", "Dashboard", "Banking", "UX Design"],
