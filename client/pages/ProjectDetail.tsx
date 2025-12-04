@@ -2,6 +2,7 @@ import { useParams, useNavigate } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PhoneMockup from "@/components/PhoneMockup";
+import DesktopMockup from "@/components/DesktopMockup";
 import { ArrowLeft, ExternalLink } from "lucide-react";
 
 export default function ProjectDetail() {
