@@ -444,7 +444,11 @@ export default function ProjectDetail() {
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {project.mockupScreens.map((screen: any, index: number) => (
                   <div key={index} className="flex flex-col items-center">
-                    <PhoneMockup image={screen.image} title={screen.title} />
+                    {screen.type === "desktop" ? (
+                      <DesktopMockup image={screen.image} title={screen.title} />
+                    ) : (
+                      <PhoneMockup image={screen.image} title={screen.title} />
+                    )}
                     <p className="text-foreground/60 text-sm leading-relaxed text-center mt-4 max-w-xs">
                       {screen.description}
                     </p>
