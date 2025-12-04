@@ -254,29 +254,13 @@ export default function ProjectDetail() {
                 mockups and screen designs.
               </p>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {project.mockupScreens.map((screen: any, index: number) => (
-                  <div
-                    key={index}
-                    className="group rounded-xl overflow-hidden bg-card border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-xl hover:shadow-primary/10"
-                  >
-                    <div className="relative overflow-hidden h-96 bg-muted">
-                      <img
-                        src={screen.image}
-                        alt={screen.title}
-                        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-card/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                    </div>
-
-                    <div className="p-6">
-                      <h3 className="text-xl font-bold text-foreground mb-2 group-hover:text-primary transition-colors duration-300">
-                        {screen.title}
-                      </h3>
-                      <p className="text-foreground/60 text-sm leading-relaxed">
-                        {screen.description}
-                      </p>
-                    </div>
+                  <div key={index} className="flex flex-col items-center">
+                    <PhoneMockup image={screen.image} title={screen.title} />
+                    <p className="text-foreground/60 text-sm leading-relaxed text-center mt-4 max-w-xs">
+                      {screen.description}
+                    </p>
                   </div>
                 ))}
               </div>
