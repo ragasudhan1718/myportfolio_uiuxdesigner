@@ -104,7 +104,7 @@ export default function ProjectDetail() {
         },
       ],
       result:
-        "The redesigned platform increased user retention by 45% and reduced bounce rate by 32%. Users reported significantly improved learning satisfaction.",
+        "The new app increased farmer engagement by 60% and improved decision-making speed by 40%. Users reported significantly better accessibility in outdoor conditions and appreciated the offline functionality. The app saw a 4.8-star rating with over 50,000 downloads in the first quarter.",
       tools: ["Figma", "Adobe XD", "Protopie", "FigJam"],
     },
   };
