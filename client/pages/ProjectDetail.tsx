@@ -204,28 +204,28 @@ export default function ProjectDetail() {
           title: "File Upload Interface",
           description: "Drag and drop area with file browser and recent files",
           image:
-            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fd2f9f06d38934ef8988b551735c95c5e?format=webp&width=800",
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F1082f8030fe84d59989f6656432e2058?format=webp&width=800",
           type: "desktop",
         },
         {
-          title: "Processing State",
-          description: "Real-time progress bar and conversion status",
+          title: "File Upload Success",
+          description: "Successful file upload with processing progress indicator",
           image:
-            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fd2f9f06d38934ef8988b551735c95c5e?format=webp&width=800",
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F9ac4c85f025942a380725366c609690a?format=webp&width=800",
           type: "desktop",
         },
         {
-          title: "Success Message",
-          description: "Conversion complete with download button",
+          title: "Message Conversion Interface",
+          description: "Direct message paste conversion with dropbox interface",
           image:
-            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fd2f9f06d38934ef8988b551735c95c5e?format=webp&width=800",
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F5c9b9de5e151406d9533aa4635aac7ec?format=webp&width=800",
           type: "desktop",
         },
         {
-          title: "Message Conversion",
-          description: "Direct message paste conversion interface",
+          title: "Conversion Success & Download",
+          description: "Successfully converted message with download ready",
           image:
-            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fd2f9f06d38934ef8988b551735c95c5e?format=webp&width=800",
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fe05478f9cbc840fe97410c87c8e0869c?format=webp&width=800",
           type: "desktop",
         },
       ],
