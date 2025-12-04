@@ -5,13 +5,13 @@ import { ArrowUpRight } from "lucide-react";
 const projects = [
   {
     id: 1,
-    title: "Easy Easy",
+    title: "AgroWeather App",
     category: "App Design",
     description:
-      "A modern coding education platform with intuitive learning experiences",
+      "Farmer-focused weather and crop advisory app with real-time alerts and offline capability",
     image:
-      "https://cdn.builder.io/o/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F40c4043be8db4d4997c2f8c062acc5e5?alt=media&token=8ec9c617-d685-4f7b-a35c-79a73b960c3e&apiKey=61dacd5c91b34b0ba55d4b6c49c26bc5",
-    tags: ["Web", "Education", "UI/UX"],
+      "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fbe9da917ef564f83a50a66220ddae385?format=webp&width=800",
+    tags: ["Agriculture", "Weather", "Mobile App"],
     link: "/project/agroweather-app",
   },
   {
