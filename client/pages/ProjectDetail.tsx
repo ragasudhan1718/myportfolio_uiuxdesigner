@@ -205,24 +205,28 @@ export default function ProjectDetail() {
           description: "Drag and drop area with file browser and recent files",
           image:
             "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F271cadc3f383423a92ee506eeb312d95?format=webp&width=800",
+          type: "desktop",
         },
         {
           title: "Processing State",
           description: "Real-time progress bar and conversion status",
           image:
             "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fcf46c75821654b60a89f9cc01d3f3630?format=webp&width=800",
+          type: "desktop",
         },
         {
           title: "Success Message",
           description: "Conversion complete with download button",
           image:
             "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F0a460aadfe3f4af088b59394b638b361?format=webp&width=800",
+          type: "desktop",
         },
         {
           title: "Message Conversion",
           description: "Direct message paste conversion interface",
           image:
             "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fb6980788096b4cb9bda0b779e4f7a9e4?format=webp&width=800",
+          type: "desktop",
         },
       ],
       tags: ["Finance", "Web App", "Conversion", "Tool"],
