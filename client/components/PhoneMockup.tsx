@@ -8,7 +8,10 @@ export default function PhoneMockup({ image, title }: PhoneMockupProps) {
     <div className="flex flex-col items-center gap-4">
       <div className="relative w-full max-w-xs">
         {/* Phone Frame */}
-        <div className="relative bg-black rounded-3xl shadow-2xl" style={{ aspectRatio: "9/19" }}>
+        <div
+          className="relative bg-black rounded-3xl shadow-2xl"
+          style={{ aspectRatio: "9/19" }}
+        >
           {/* Camera Notch */}
           <div className="absolute top-0 left-1/2 transform -translate-x-1/2 w-1/3 h-6 bg-black rounded-b-3xl z-10"></div>
 

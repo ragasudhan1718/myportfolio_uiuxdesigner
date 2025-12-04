@@ -134,7 +134,8 @@ export default function ProjectDetail() {
       highlights: [
         {
           title: "Form Validation",
-          description: "Real-time validation feedback for username and password fields",
+          description:
+            "Real-time validation feedback for username and password fields",
         },
         {
           title: "Security Focus",
@@ -142,24 +143,28 @@ export default function ProjectDetail() {
         },
         {
           title: "Accessibility",
-          description: "WCAG compliant with proper contrast and keyboard navigation",
+          description:
+            "WCAG compliant with proper contrast and keyboard navigation",
         },
         {
           title: "Multi-Platform",
-          description: "Responsive design working seamlessly across all devices",
+          description:
+            "Responsive design working seamlessly across all devices",
         },
       ],
       mockupScreens: [
         {
           title: "Login Screen (Mobile)",
-          description: "Clean login interface with username and password fields optimized for mobile devices",
+          description:
+            "Clean login interface with username and password fields optimized for mobile devices",
           image:
             "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F1ff01ce65d7b4144b274e8c332be869a?alt=media&token=70804565-1537-4ce1-a432-984e14cad36e&apiKey=61dacd5c91b34b0ba55d4b6c49c26bc5",
           type: "mobile",
         },
         {
           title: "Login Screen (Desktop)",
-          description: "Responsive desktop version of the login interface with enhanced layout for larger screens",
+          description:
+            "Responsive desktop version of the login interface with enhanced layout for larger screens",
           image:
             "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F1ff01ce65d7b4144b274e8c332be869a?alt=media&token=70804565-1537-4ce1-a432-984e14cad36e&apiKey=61dacd5c91b34b0ba55d4b6c49c26bc5",
           type: "desktop",
@@ -184,15 +189,18 @@ export default function ProjectDetail() {
       highlights: [
         {
           title: "Drag & Drop Upload",
-          description: "Intuitive file upload with visual feedback and progress tracking",
+          description:
+            "Intuitive file upload with visual feedback and progress tracking",
         },
         {
           title: "Real-Time Conversion",
-          description: "Instant MT103 to MX format conversion with detailed logging",
+          description:
+            "Instant MT103 to MX format conversion with detailed logging",
         },
         {
           title: "Error Handling",
-          description: "Clear error messages and validation for invalid file formats",
+          description:
+            "Clear error messages and validation for invalid file formats",
         },
         {
           title: "Batch Processing",
@@ -209,7 +217,8 @@ export default function ProjectDetail() {
         },
         {
           title: "File Upload Success",
-          description: "Successful file upload with processing progress indicator",
+          description:
+            "Successful file upload with processing progress indicator",
           image:
             "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F9ac4c85f025942a380725366c609690a?format=webp&width=800",
           type: "desktop",
@@ -248,19 +257,23 @@ export default function ProjectDetail() {
       highlights: [
         {
           title: "User-Centric Design",
-          description: "Clear, easy-to-navigate components prioritizing user experience",
+          description:
+            "Clear, easy-to-navigate components prioritizing user experience",
         },
         {
           title: "Intuitive Loan Tracking",
-          description: "Interactive loan cards displaying loan types and outstanding balances",
+          description:
+            "Interactive loan cards displaying loan types and outstanding balances",
         },
         {
           title: "Real-Time Balance",
-          description: "Always-accessible account balance with real-time updates",
+          description:
+            "Always-accessible account balance with real-time updates",
         },
         {
           title: "Advanced Filtering",
-          description: "Easy loan statement filtering by time period and custom date ranges",
+          description:
+            "Easy loan statement filtering by time period and custom date ranges",
         },
       ],
       mockupScreens: [
@@ -295,7 +308,7 @@ export default function ProjectDetail() {
       ],
       tags: ["Finance", "Dashboard", "Banking", "UX Design"],
     },
-    "branding": {
+    branding: {
       title: "Branding",
       subtitle: "Complete Visual Identity System",
       category: "Branding Design",
@@ -509,7 +522,10 @@ export default function ProjectDetail() {
                 {project.mockupScreens.map((screen: any, index: number) => (
                   <div key={index} className="flex flex-col items-center">
                     {screen.type === "desktop" ? (
-                      <DesktopMockup image={screen.image} title={screen.title} />
+                      <DesktopMockup
+                        image={screen.image}
+                        title={screen.title}
+                      />
                     ) : (
                       <PhoneMockup image={screen.image} title={screen.title} />
                     )}
