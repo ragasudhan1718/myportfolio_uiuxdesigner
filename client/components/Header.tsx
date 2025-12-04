@@ -32,11 +32,13 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center py-4">
           <Link to="/" className="flex items-center gap-2 group cursor-pointer">
-            <div className="relative w-10 h-10 bg-gradient-to-r from-primary to-secondary rounded-lg flex items-center justify-center overflow-hidden">
+            <div className="relative w-10 h-10 rounded-lg overflow-hidden border-2 border-primary shadow-lg">
+              <img
+                src="https://api.dicebear.com/7.x/avataaars/svg?seed=Ragasudhan"
+                alt="Profile"
+                className="w-full h-full object-cover"
+              />
               <div className="absolute inset-0 bg-gradient-to-r from-primary via-secondary to-primary opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              <span className="relative text-lg font-bold text-primary-foreground">
-                R
-              </span>
             </div>
             <span className="text-xl font-bold text-foreground hidden sm:inline">
               Ragasudhan
