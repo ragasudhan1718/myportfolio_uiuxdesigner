@@ -28,6 +28,7 @@ export default function ProjectDetail() {
             "Main weather dashboard displaying current conditions, temperature, and soil moisture information.",
           image:
             "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fab2dae8900e0428baf0800a4e3da60ca?format=webp&width=800",
+          type: "mobile",
         },
         {
           title: "Mobile App Interface",
@@ -35,6 +36,7 @@ export default function ProjectDetail() {
             "Clean mobile interface with easy-to-read weather data and forecast information.",
           image:
             "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F7406a3e067be42cd8b32a1d1f06d331e?format=webp&width=800",
+          type: "mobile",
         },
         {
           title: "Offline Mode",
@@ -42,6 +44,7 @@ export default function ProjectDetail() {
             "Offline capability showing last updated data to ensure farmers have access even without connectivity.",
           image:
             "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fa40ee7350ef24eb2b288d0de69f2d1d0?format=webp&width=800",
+          type: "mobile",
         },
         {
           title: "Design System & Components",
@@ -49,6 +52,7 @@ export default function ProjectDetail() {
             "Comprehensive design system with reusable components, typography, and color palette guidelines.",
           image:
             "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F72421e60fdb7404cbbd9b10fd9d9e9f9?format=webp&width=800",
+          type: "mobile",
         },
         {
           title: "UX Strategy Overview",
@@ -56,6 +60,7 @@ export default function ProjectDetail() {
             "User research findings and UX goals that guided the design process and problem-solving approach.",
           image:
             "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F8c6b33b07dd74fed91a83cf04d50b7b3?format=webp&width=800",
+          type: "mobile",
         },
         {
           title: "Interactive Prototypes",
@@ -63,6 +68,7 @@ export default function ProjectDetail() {
             "Interactive prototypes and wireframes showing the complete user journey and interaction patterns.",
           image:
             "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F2af2908530084ecf8c3e2c9dc2c6b841?format=webp&width=800",
+          type: "mobile",
         },
         {
           title: "Settings & Customization",
@@ -70,6 +76,7 @@ export default function ProjectDetail() {
             "User settings panel allowing customization of theme, language, notifications, and location preferences.",
           image:
             "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F5314d7bc464b4f4ab8c6009a1d64cbec?format=webp&width=800",
+          type: "mobile",
         },
         {
           title: "Final Settings Interface",
@@ -77,6 +84,7 @@ export default function ProjectDetail() {
             "Polished settings interface with intuitive navigation and comprehensive user control options.",
           image:
             "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F79496fbf8bd14404a855c99f84d747eb?format=webp&width=800",
+          type: "mobile",
         },
       ],
       images: [
