@@ -8,19 +8,17 @@ export default function ProjectDetail() {
   const navigate = useNavigate();
 
   const projectDetails: Record<string, any> = {
-    "easy-easy": {
-      title: "Easy Easy",
-      subtitle: "Coding Education Platform",
+    "agroweather-app": {
+      title: "AgroWeather App",
+      subtitle: "Farmer-Focused Weather & Crop Advisory",
       category: "App Design",
-      year: "2024",
-      client: "Easy Easy EdTech",
-      role: "Lead UX/UI Designer",
+      year: "2025",
       challenge:
-        "Easy Easy needed a modern, intuitive platform that makes coding education accessible to beginners. The existing interface was overwhelming with complex navigation and outdated visual design.",
+        "Farmers needed real-time weather data and crop advisory information, but existing weather apps were not designed for agricultural use. The interface was cluttered, hard to read in outdoor conditions, and lacked critical farming-specific alerts like pesticide spray recommendations and soil moisture tracking.",
       solution:
-        "I designed a clean, progressive learning interface with simplified navigation, interactive code examples, and a modern gradient-based design system. The platform now features a smooth onboarding experience and gamified learning elements.",
+        "Designed a dedicated agricultural weather app with large, easy-to-read icons, high-contrast colors for outdoor visibility, and offline capability. Implemented visual alerts for critical farming decisions (rain forecasts before pesticide spraying) and real-time soil moisture monitoring. The interface prioritizes simplicity with minimal text and color-coded information.",
       image:
-        "https://cdn.builder.io/o/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F40c4043be8db4d4997c2f8c062acc5e5?alt=media&token=8ec9c617-d685-4f7b-a35c-79a73b960c3e&apiKey=61dacd5c91b34b0ba55d4b6c49c26bc5",
+        "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fbe9da917ef564f83a50a66220ddae385?format=webp&width=800",
       mockupScreens: [
         {
           title: "Weather Dashboard",
