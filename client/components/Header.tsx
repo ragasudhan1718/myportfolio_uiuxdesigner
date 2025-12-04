@@ -62,8 +62,9 @@ export default function Header() {
           {/* CTA Buttons */}
           <div className="hidden md:flex items-center gap-4">
             <a
-              href="https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F2f8a8c7d5e6f9a1b2c3d4e5f6g7h8i9j?format=webp"
-              download="Ragasudhan_Resume.pdf"
+              href="/Ragasudhan_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex items-center gap-2 px-4 py-2 border border-primary text-primary rounded-lg font-medium hover:bg-primary/10 transition-all duration-300"
             >
               <Download size={16} />
