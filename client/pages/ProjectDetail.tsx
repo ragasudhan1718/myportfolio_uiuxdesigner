@@ -295,6 +295,70 @@ export default function ProjectDetail() {
       ],
       tags: ["Finance", "Dashboard", "Banking", "UX Design"],
     },
+    "branding": {
+      title: "Branding",
+      subtitle: "Complete Visual Identity System",
+      category: "Branding Design",
+      year: "2025",
+      challenge:
+        "Needed to establish a cohesive visual identity that could work across multiple platforms and applications while maintaining flexibility for different contexts and brand expressions.",
+      solution:
+        "Created three distinct visual directions representing different brand personalities: a sleek, futuristic gradient dark tech theme, a vibrant orange accent professional approach, and a corporate blue professional aesthetic. Each direction maintains consistent brand values while offering flexibility.",
+      image:
+        "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F6404304a62f54b8ab35cb7e3e93b1689?format=webp&width=800",
+      result:
+        "Successfully delivered a comprehensive branding system that can be adapted for social media, profile branding, and various marketing materials. The multiple visual directions provide flexibility while maintaining brand consistency.",
+      tools: ["Figma", "Adobe Illustrator", "Adobe XD"],
+      highlights: [
+        {
+          title: "Multiple Visual Directions",
+          description:
+            "Three cohesive brand directions catering to different brand expressions and use cases",
+        },
+        {
+          title: "Consistent Identity",
+          description:
+            "Unified brand values maintained across all visual directions",
+        },
+        {
+          title: "Flexible Application",
+          description:
+            "Design system easily adaptable for social media, web, and print materials",
+        },
+        {
+          title: "Professional Polish",
+          description:
+            "High-quality design suitable for corporate and creative applications",
+        },
+      ],
+      mockupScreens: [
+        {
+          title: "Gradient Dark Tech Theme",
+          description:
+            "Sleek and futuristic visual direction with gradient dark tech aesthetic",
+          image:
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F4ed8d448e12140a18796c84995745fc7?format=webp&width=800",
+          type: "desktop",
+        },
+        {
+          title: "Orange Accent Theme",
+          description:
+            "Brand-aligned visual direction with vibrant orange accent colors",
+          image:
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fc6d8a305209f40669d4a7ec256a3b0cf?format=webp&width=800",
+          type: "desktop",
+        },
+        {
+          title: "Professional Blue Theme",
+          description:
+            "Corporate and professional visual direction with blue color palette",
+          image:
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fe5f1224009e14e109684c085556ee14d?format=webp&width=800",
+          type: "desktop",
+        },
+      ],
+      tags: ["Branding", "Visual Identity", "Design System"],
+    },
   };
 
   const project = projectDetails[slug || ""];
