@@ -12,7 +12,7 @@ const projects = [
     image:
       "https://cdn.builder.io/o/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F40c4043be8db4d4997c2f8c062acc5e5?alt=media&token=8ec9c617-d685-4f7b-a35c-79a73b960c3e&apiKey=61dacd5c91b34b0ba55d4b6c49c26bc5",
     tags: ["Web", "Education", "UI/UX"],
-    link: "/project/easy-easy",
+    link: "/project/agroweather-app",
   },
   {
     id: 2,
