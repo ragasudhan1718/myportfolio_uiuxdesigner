@@ -85,22 +85,22 @@ export default function ProjectDetail() {
         {
           title: "User Research",
           description:
-            "Conducted 15+ user interviews with coding beginners to understand pain points",
+            "Interviewed 20+ farmers across different regions to understand daily challenges and accessibility needs in outdoor conditions",
         },
         {
-          title: "Progressive Learning",
+          title: "Offline Capability",
           description:
-            "Designed a multi-level learning path that adapts to user skill progression",
+            "Implemented offline-first architecture allowing farmers to access cached weather data without constant connectivity",
         },
         {
-          title: "Gamification",
+          title: "Critical Alert System",
           description:
-            "Implemented achievement systems and progress tracking to increase engagement",
+            "Designed visual alert banners for high-priority farming decisions like pesticide spray recommendations before rain",
         },
         {
-          title: "Modern Design System",
+          title: "High Contrast Design",
           description:
-            "Created comprehensive design system with reusable components and patterns",
+            "Optimized colors and typography for outdoor visibility with large icons and minimal text for quick comprehension",
         },
       ],
       result:
