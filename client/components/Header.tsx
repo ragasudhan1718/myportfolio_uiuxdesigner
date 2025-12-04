@@ -34,7 +34,7 @@ export default function Header() {
           <Link to="/" className="flex items-center gap-2 group cursor-pointer">
             <div className="relative w-10 h-10 rounded-lg overflow-hidden border-2 border-primary shadow-lg">
               <img
-                src="https://api.dicebear.com/7.x/avataaars/svg?seed=Ragasudhan"
+                src="https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F5fc1275ea3fa4eb888c088b63d73f43f?format=webp&width=800"
                 alt="Profile"
                 className="w-full h-full object-cover"
               />
