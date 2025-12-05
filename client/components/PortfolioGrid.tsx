@@ -89,7 +89,7 @@ export default function PortfolioGrid() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="space-y-12">
           {projects.map((project, index) => (
             <div
               key={project.id}
@@ -99,53 +99,57 @@ export default function PortfolioGrid() {
               onMouseLeave={() => setHoveredId(null)}
               onClick={() => project.link && navigate(project.link)}
             >
-              <div className="relative overflow-hidden rounded-xl bg-card border border-border transition-all duration-300 h-full flex flex-col">
-                {/* Image Container */}
-                <div className="relative overflow-hidden h-64 bg-muted">
-                  <img
-                    src={project.image}
-                    alt={project.title}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-card/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                </div>
-
-                {/* Content */}
-                <div className="p-6 flex-1 flex flex-col">
-                  <div className="mb-3">
-                    <span className="inline-block px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold">
-                      {project.category}
-                    </span>
-                  </div>
-
-                  <h3 className="text-xl font-bold mb-2 text-foreground group-hover:text-primary transition-colors duration-300">
-                    {project.title}
-                  </h3>
-
-                  <p className="text-foreground/60 text-sm mb-4 flex-1">
-                    {project.description}
-                  </p>
-
-                  {/* Tags */}
-                  <div className="flex flex-wrap gap-2 mb-4">
-                    {project.tags.map((tag) => (
-                      <span
-                        key={tag}
-                        className="text-xs text-foreground/50 bg-muted px-2 py-1 rounded"
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-
-                  {/* View Button */}
-                  <button className="flex items-center gap-2 text-primary font-semibold group/btn">
-                    <span>View Project</span>
-                    <ArrowUpRight
-                      size={16}
-                      className="transition-transform duration-300 group-hover/btn:translate-x-1 group-hover/btn:-translate-y-1"
+              <div className="relative overflow-hidden rounded-xl bg-card border border-border transition-all duration-300 h-full">
+                <div className="grid grid-cols-1 md:grid-cols-5 gap-0">
+                  {/* Image Container - Left Side */}
+                  <div className="md:col-span-2 relative overflow-hidden h-64 md:h-full bg-muted">
+                    <img
+                      src={project.image}
+                      alt={project.title}
+                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                     />
-                  </button>
+                    <div className="absolute inset-0 bg-gradient-to-r from-transparent to-card/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  </div>
+
+                  {/* Content - Right Side */}
+                  <div className="md:col-span-3 p-6 md:p-8 flex flex-col justify-between">
+                    <div>
+                      <div className="mb-4">
+                        <span className="inline-block px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold">
+                          {project.category}
+                        </span>
+                      </div>
+
+                      <h3 className="text-2xl md:text-3xl font-bold mb-3 text-foreground group-hover:text-primary transition-colors duration-300">
+                        {project.title}
+                      </h3>
+
+                      <p className="text-foreground/70 text-sm md:text-base mb-6 leading-relaxed">
+                        {project.description}
+                      </p>
+
+                      {/* Tags */}
+                      <div className="flex flex-wrap gap-2 mb-6">
+                        {project.tags.map((tag) => (
+                          <span
+                            key={tag}
+                            className="text-xs text-foreground/50 bg-muted px-3 py-1 rounded-full"
+                          >
+                            {tag}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+
+                    {/* View Button */}
+                    <button className="flex items-center gap-2 text-primary font-semibold group/btn w-fit">
+                      <span>View Project</span>
+                      <ArrowUpRight
+                        size={18}
+                        className="transition-transform duration-300 group-hover/btn:translate-x-1 group-hover/btn:-translate-y-1"
+                      />
+                    </button>
+                  </div>
                 </div>
 
                 {/* Hover Border Animation */}
