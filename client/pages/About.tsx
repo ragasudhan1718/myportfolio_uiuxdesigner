@@ -60,9 +60,9 @@ export default function About() {
                 </div>
 
                 <div>
-                  <h3 className="text-xl font-bold mb-3">As a Fresher in the Design World</h3>
+                  <h3 className="text-xl font-bold mb-3">My Design Philosophy</h3>
                   <p className="text-foreground/70 mb-4 leading-relaxed">
-                    Being a fresher gives me the advantage of bringing fresh perspectives and enthusiasm to every project. I'm eager to learn, grow creatively, and contribute meaningfully to product design. My approach combines theoretical knowledge with practical problem-solving skills.
+                    I bring fresh perspectives and boundless enthusiasm to every design challenge. I'm constantly evolving, learning new methodologies, and pushing creative boundaries. My approach combines deep design theory with practical problem-solving, ensuring that every solution is both beautiful and functional. I'm passionate about creating designs that not only look great but genuinely improve user experiences.
                   </p>
                 </div>
 
