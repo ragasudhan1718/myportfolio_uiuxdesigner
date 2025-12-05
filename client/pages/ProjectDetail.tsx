@@ -127,7 +127,7 @@ export default function ProjectDetail() {
       solution:
         "Created a clean, minimalist login interface with clear form validation, password strength indicators, and 'Forgot Password' functionality. The design emphasizes security through visual cues while maintaining an inviting appearance.",
       image:
-        "https://cdn.builder.io/o/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F1ff01ce65d7b4144b274e8c332be869a?alt=media&token=70804565-1537-4ce1-a432-984e14cad36e&apiKey=61dacd5c91b34b0ba55d4b6c49c26bc5",
+        "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F819477c606c34056a938b091d7bb7226?format=webp&width=800",
       result:
         "The login interface achieved a 99.2% successful first-time authentication rate and reduced support tickets related to login issues by 75%. Users praised the intuitive design and quick loading times.",
       tools: ["Figma", "Adobe XD", "Protopie"],
