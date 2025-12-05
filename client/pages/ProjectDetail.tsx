@@ -20,7 +20,7 @@ export default function ProjectDetail() {
       solution:
         "Designed a dedicated agricultural weather app with large, easy-to-read icons, high-contrast colors for outdoor visibility, and offline capability. Implemented visual alerts for critical farming decisions (rain forecasts before pesticide spraying) and real-time soil moisture monitoring. The interface prioritizes simplicity with minimal text and color-coded information.",
       image:
-        "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fbe9da917ef564f83a50a66220ddae385?format=webp&width=800",
+        "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F794fba14f047423f94df26fda88defc9?format=webp&width=800",
       mockupScreens: [
         {
           title: "Weather Dashboard",
@@ -158,7 +158,7 @@ export default function ProjectDetail() {
           description:
             "Clean login interface with username and password fields optimized for mobile devices",
           image:
-            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F1ff01ce65d7b4144b274e8c332be869a?alt=media&token=70804565-1537-4ce1-a432-984e14cad36e&apiKey=61dacd5c91b34b0ba55d4b6c49c26bc5",
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fe73cefdc8d5846e1bee657edd41419a4?format=webp&width=800",
           type: "mobile",
         },
         {
@@ -166,7 +166,7 @@ export default function ProjectDetail() {
           description:
             "Responsive desktop version of the login interface with enhanced layout for larger screens",
           image:
-            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F1ff01ce65d7b4144b274e8c332be869a?alt=media&token=70804565-1537-4ce1-a432-984e14cad36e&apiKey=61dacd5c91b34b0ba55d4b6c49c26bc5",
+            "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fe73cefdc8d5846e1bee657edd41419a4?format=webp&width=800",
           type: "desktop",
         },
       ],
