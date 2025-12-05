@@ -27,62 +27,97 @@ export default function About() {
         </div>
       </section>
 
-      {/* Placeholder Content */}
+      {/* About Content */}
       <section className="pb-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
-          <div className="bg-card border border-border rounded-xl p-12 text-center animate-fade-in">
-            <div className="mb-6">
-              <div className="inline-block p-4 bg-primary/10 rounded-full">
-                <div className="w-24 h-24 bg-gradient-to-r from-primary to-secondary rounded-full flex items-center justify-center">
-                  <span className="text-4xl font-bold text-primary-foreground">
-                    AR
-                  </span>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+            {/* Profile Section */}
+            <div className="md:col-span-1 flex flex-col items-center">
+              <div className="mb-6">
+                <div className="inline-block p-4 bg-primary/10 rounded-full">
+                  <div className="w-32 h-32 bg-gradient-to-r from-primary to-secondary rounded-full overflow-hidden flex items-center justify-center border-4 border-primary">
+                    <img
+                      src="https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F5fc1275ea3fa4eb888c088b63d73f43f?format=webp&width=800"
+                      alt="Ragasudhan"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                </div>
+              </div>
+              <h3 className="text-2xl font-bold text-center">Ragasudhan R</h3>
+              <p className="text-primary font-semibold mt-2">UI/UX Designer (Fresher)</p>
+              <p className="text-foreground/60 text-sm text-center mt-2">Krishnagiri, Tamilnadu</p>
+            </div>
+
+            {/* Content Section */}
+            <div className="md:col-span-2">
+              <div className="space-y-6">
+                <div>
+                  <h2 className="text-3xl font-bold mb-4">Passionate About UI/UX Design</h2>
+                  <p className="text-foreground/70 mb-4 leading-relaxed">
+                    I'm a UI/UX Designer with hands-on experience in UI development and customization for real-time internet banking projects. I'm passionate about creating intuitive, user-centered designs and exploring the endless possibilities of generative AI in design.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="text-xl font-bold mb-3">As a Fresher in the Design World</h3>
+                  <p className="text-foreground/70 mb-4 leading-relaxed">
+                    Being a fresher gives me the advantage of bringing fresh perspectives and enthusiasm to every project. I'm eager to learn, grow creatively, and contribute meaningfully to product design. My approach combines theoretical knowledge with practical problem-solving skills.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="text-xl font-bold mb-3">My Journey</h3>
+                  <ul className="space-y-3 text-foreground/70">
+                    <li className="flex items-start gap-3">
+                      <ArrowRight
+                        size={18}
+                        className="text-primary mt-0.5 flex-shrink-0"
+                      />
+                      <span>Completed Bachelor's degree in Technology with a strong foundation in design principles</span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <ArrowRight
+                        size={18}
+                        className="text-primary mt-0.5 flex-shrink-0"
+                      />
+                      <span>Gained practical experience through internship at BBSSL-Software Solutions (09/2022 - Present)</span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <ArrowRight
+                        size={18}
+                        className="text-primary mt-0.5 flex-shrink-0"
+                      />
+                      <span>Worked on UI customization for AGD Bank's internet banking platform using modern frameworks</span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <ArrowRight
+                        size={18}
+                        className="text-primary mt-0.5 flex-shrink-0"
+                      />
+                      <span>Currently seeking a UI/UX design role to grow creatively and contribute to innovative products</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div>
+                  <h3 className="text-xl font-bold mb-3">Key Skills</h3>
+                  <div className="flex flex-wrap gap-2">
+                    {["Figma", "Adobe Illustrator", "HTML/CSS", "JavaScript", "UI Design", "UX Research", "Prototyping", "Responsive Design", "Design Systems", "Generative AI"].map((skill) => (
+                      <span
+                        key={skill}
+                        className="px-4 py-2 bg-primary/10 border border-primary/30 text-primary rounded-full text-sm font-medium"
+                      >
+                        {skill}
+                      </span>
+                    ))}
+                  </div>
                 </div>
               </div>
             </div>
+          </div>
 
-            <h2 className="text-3xl font-bold mb-4">About This Page</h2>
-            <p className="text-foreground/60 mb-8 max-w-2xl mx-auto">
-              This is a placeholder page. The About section is ready to be
-              filled with your story, background, and experience.
-            </p>
-
-            <div className="bg-gradient-to-r from-primary/10 to-secondary/10 border border-primary/20 rounded-lg p-8 mb-8">
-              <p className="text-foreground/70 mb-4">
-                Tell me what you'd like on this page. You can ask me to:
-              </p>
-              <ul className="text-left max-w-md mx-auto space-y-3 text-foreground/60 mb-6">
-                <li className="flex items-start gap-3">
-                  <ArrowRight
-                    size={18}
-                    className="text-primary mt-0.5 flex-shrink-0"
-                  />
-                  <span>Add your professional biography and background</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <ArrowRight
-                    size={18}
-                    className="text-primary mt-0.5 flex-shrink-0"
-                  />
-                  <span>Create an experience timeline or journey section</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <ArrowRight
-                    size={18}
-                    className="text-primary mt-0.5 flex-shrink-0"
-                  />
-                  <span>Add your photo and personal story</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <ArrowRight
-                    size={18}
-                    className="text-primary mt-0.5 flex-shrink-0"
-                  />
-                  <span>Include testimonials or client feedback</span>
-                </li>
-              </ul>
-            </div>
-
+          <div className="text-center">
             <Link
               to="/"
               className="inline-block px-6 py-3 bg-gradient-to-r from-primary to-secondary text-primary-foreground rounded-lg font-semibold hover:shadow-lg hover:shadow-primary/50 transition-all duration-300 transform hover:scale-105"
