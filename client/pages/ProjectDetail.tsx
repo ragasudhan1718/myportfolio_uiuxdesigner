@@ -20,7 +20,7 @@ export default function ProjectDetail() {
       solution:
         "Designed a dedicated agricultural weather app with large, easy-to-read icons, high-contrast colors for outdoor visibility, and offline capability. Implemented visual alerts for critical farming decisions (rain forecasts before pesticide spraying) and real-time soil moisture monitoring. The interface prioritizes simplicity with minimal text and color-coded information.",
       image:
-        "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2Fcee307d31a9f4f80bec090f6ef7ddf4b?format=webp&width=800",
+        "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F963c32138a8347f2a46e9e0b59a480f1?format=webp&width=800",
       mockupScreens: [
         {
           title: "Weather Dashboard",
@@ -127,7 +127,7 @@ export default function ProjectDetail() {
       solution:
         "Created a clean, minimalist login interface with clear form validation, password strength indicators, and 'Forgot Password' functionality. The design emphasizes security through visual cues while maintaining an inviting appearance.",
       image:
-        "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F819477c606c34056a938b091d7bb7226?format=webp&width=800",
+        "https://cdn.builder.io/api/v1/image/assets%2F61dacd5c91b34b0ba55d4b6c49c26bc5%2F4a8cb98851f54146982071ac03690b98?format=webp&width=800",
       result:
         "The login interface achieved a 99.2% successful first-time authentication rate and reduced support tickets related to login issues by 75%. Users praised the intuitive design and quick loading times.",
       tools: ["Figma", "Adobe XD", "Protopie"],
