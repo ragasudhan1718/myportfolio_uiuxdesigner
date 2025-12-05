@@ -32,14 +32,13 @@ export default function Contact() {
 
   const contactInfo = [
     { icon: Mail, label: "Email", value: "ragasudhan1718@gmail.com" },
-    { icon: Phone, label: "Phone", value: "+1 (555) 123-4567" },
-    { icon: MapPin, label: "Location", value: "San Francisco, CA" },
+    { icon: Phone, label: "Phone", value: "+91 6382350738" },
+    { icon: MapPin, label: "Location", value: "India" },
   ];
 
   const socialLinks = [
-    { icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
-    { icon: Twitter, href: "https://twitter.com", label: "Twitter" },
-    { icon: Github, href: "https://github.com", label: "GitHub" },
+    { icon: Linkedin, href: "https://www.linkedin.com/in/ragasudhan-r-03b2aa235?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app", label: "LinkedIn" },
+    { icon: Github, href: "https://github.com/ragasudhan1718", label: "GitHub" },
   ];
 
   return (
