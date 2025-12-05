@@ -45,7 +45,7 @@ export default function About() {
                 </div>
               </div>
               <h3 className="text-2xl font-bold text-center">Ragasudhan R</h3>
-              <p className="text-primary font-semibold mt-2">UI/UX Designer (Fresher)</p>
+              <p className="text-primary font-semibold mt-2">UI/UX Designer & Creative Innovator</p>
               <p className="text-foreground/60 text-sm text-center mt-2">Krishnagiri, Tamilnadu</p>
             </div>
 
