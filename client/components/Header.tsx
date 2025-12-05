@@ -16,8 +16,11 @@ export default function Header() {
   }, []);
 
   const navLinks = [
-    { href: "/", label: "Portfolio" },
+    { href: "/", label: "Home" },
     { href: "/about", label: "About" },
+    { href: "#journey", label: "Journey" },
+    { href: "#expertise", label: "Expertise" },
+    { href: "#portfolio", label: "Projects" },
     { href: "/contact", label: "Contact" },
   ];
 
@@ -71,10 +74,12 @@ export default function Header() {
               Resume
             </a>
             <a
-              href="#contact"
+              href="https://www.behance.net/RagasudhanDesign"
+              target="_blank"
+              rel="noopener noreferrer"
               className="px-6 py-2 bg-gradient-to-r from-primary to-secondary text-primary-foreground rounded-lg font-medium hover:shadow-lg hover:shadow-primary/50 transition-all duration-300 transform hover:scale-105"
             >
-              Get in Touch
+              Behance Portfolio
             </a>
           </div>
 
@@ -111,11 +116,13 @@ export default function Header() {
               Resume
             </a>
             <a
-              href="#contact"
+              href="https://www.behance.net/RagasudhanDesign"
+              target="_blank"
+              rel="noopener noreferrer"
               className="block mt-2 px-6 py-2 bg-gradient-to-r from-primary to-secondary text-primary-foreground rounded-lg font-medium text-center"
               onClick={() => setMobileMenuOpen(false)}
             >
-              Get in Touch
+              Behance Portfolio
             </a>
           </nav>
         )}
