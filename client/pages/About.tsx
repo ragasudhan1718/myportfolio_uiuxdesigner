@@ -45,24 +45,42 @@ export default function About() {
                 </div>
               </div>
               <h3 className="text-2xl font-bold text-center">Ragasudhan R</h3>
-              <p className="text-primary font-semibold mt-2">UI/UX Designer & Creative Innovator</p>
-              <p className="text-foreground/60 text-sm text-center mt-2">Krishnagiri, Tamilnadu</p>
+              <p className="text-primary font-semibold mt-2">
+                UI/UX Designer & Creative Innovator
+              </p>
+              <p className="text-foreground/60 text-sm text-center mt-2">
+                Krishnagiri, Tamilnadu
+              </p>
             </div>
 
             {/* Content Section */}
             <div className="md:col-span-2">
               <div className="space-y-6">
                 <div>
-                  <h2 className="text-3xl font-bold mb-4">Passionate About UI/UX Design</h2>
+                  <h2 className="text-3xl font-bold mb-4">
+                    Passionate About UI/UX Design
+                  </h2>
                   <p className="text-foreground/70 mb-4 leading-relaxed">
-                    I'm a UI/UX Designer with hands-on experience in UI development and customization for real-time internet banking projects. I'm passionate about creating intuitive, user-centered designs and exploring the endless possibilities of generative AI in design.
+                    I'm a UI/UX Designer with hands-on experience in UI
+                    development and customization for real-time internet banking
+                    projects. I'm passionate about creating intuitive,
+                    user-centered designs and exploring the endless
+                    possibilities of generative AI in design.
                   </p>
                 </div>
 
                 <div>
-                  <h3 className="text-xl font-bold mb-3">My Design Philosophy</h3>
+                  <h3 className="text-xl font-bold mb-3">
+                    My Design Philosophy
+                  </h3>
                   <p className="text-foreground/70 mb-4 leading-relaxed">
-                    I bring fresh perspectives and boundless enthusiasm to every design challenge. I'm constantly evolving, learning new methodologies, and pushing creative boundaries. My approach combines deep design theory with practical problem-solving, ensuring that every solution is both beautiful and functional. I'm passionate about creating designs that not only look great but genuinely improve user experiences.
+                    I bring fresh perspectives and boundless enthusiasm to every
+                    design challenge. I'm constantly evolving, learning new
+                    methodologies, and pushing creative boundaries. My approach
+                    combines deep design theory with practical problem-solving,
+                    ensuring that every solution is both beautiful and
+                    functional. I'm passionate about creating designs that not
+                    only look great but genuinely improve user experiences.
                   </p>
                 </div>
 
@@ -74,34 +92,48 @@ export default function About() {
                         size={18}
                         className="text-primary mt-0.5 flex-shrink-0"
                       />
-                      <span>Completed Bachelor's degree in Technology with a strong foundation in design principles</span>
+                      <span>
+                        Completed Bachelor's degree in Technology with a strong
+                        foundation in design principles
+                      </span>
                     </li>
                     <li className="flex items-start gap-3">
                       <ArrowRight
                         size={18}
                         className="text-primary mt-0.5 flex-shrink-0"
                       />
-                      <span>Gained practical experience through internship at BBSSL-Software Solutions (09/2022 - Present)</span>
+                      <span>
+                        Gained practical experience through internship at
+                        BBSSL-Software Solutions (09/2022 - Present)
+                      </span>
                     </li>
                     <li className="flex items-start gap-3">
                       <ArrowRight
                         size={18}
                         className="text-primary mt-0.5 flex-shrink-0"
                       />
-                      <span>Worked on UI customization for AGD Bank's internet banking platform using modern frameworks</span>
+                      <span>
+                        Worked on UI customization for AGD Bank's internet
+                        banking platform using modern frameworks
+                      </span>
                     </li>
                     <li className="flex items-start gap-3">
                       <ArrowRight
                         size={18}
                         className="text-primary mt-0.5 flex-shrink-0"
                       />
-                      <span>Currently seeking a UI/UX design role to grow creatively and contribute to innovative products</span>
+                      <span>
+                        Currently seeking a UI/UX design role to grow creatively
+                        and contribute to innovative products
+                      </span>
                     </li>
                   </ul>
                 </div>
 
                 <div>
-                  <h3 className="text-xl font-bold mb-6">Tools & Technologies</h3>
+                  <h3 className="text-xl font-bold mb-6">
+                    Tools & Technologies
+                  </h3>
 
                   {/* Design Tools */}
                   <div className="mb-8">
@@ -120,7 +152,9 @@ export default function About() {
                           className="p-4 bg-card border border-border rounded-lg text-center hover:border-primary hover:bg-primary/5 transition-all duration-300"
                         >
                           <div className="text-3xl mb-2">{tool.emoji}</div>
-                          <p className="text-sm font-medium text-foreground">{tool.name}</p>
+                          <p className="text-sm font-medium text-foreground">
+                            {tool.name}
+                          </p>
                         </div>
                       ))}
                     </div>
@@ -128,7 +162,9 @@ export default function About() {
 
                   {/* UI/UX & Frontend */}
                   <div className="mb-8">
-                    <h4 className="text-primary font-semibold mb-4">UI/UX & Frontend</h4>
+                    <h4 className="text-primary font-semibold mb-4">
+                      UI/UX & Frontend
+                    </h4>
                     <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
                       {[
                         { name: "HTML/CSS", emoji: "💻" },
@@ -143,7 +179,9 @@ export default function About() {
                           className="p-4 bg-card border border-border rounded-lg text-center hover:border-primary hover:bg-primary/5 transition-all duration-300"
                         >
                           <div className="text-3xl mb-2">{tool.emoji}</div>
-                          <p className="text-sm font-medium text-foreground">{tool.name}</p>
+                          <p className="text-sm font-medium text-foreground">
+                            {tool.name}
+                          </p>
                         </div>
                       ))}
                     </div>
@@ -151,7 +189,9 @@ export default function About() {
 
                   {/* Other Tools */}
                   <div>
-                    <h4 className="text-primary font-semibold mb-4">Other Skills</h4>
+                    <h4 className="text-primary font-semibold mb-4">
+                      Other Skills
+                    </h4>
                     <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
                       {[
                         { name: "Prototyping", emoji: "🎬" },
@@ -166,7 +206,9 @@ export default function About() {
                           className="p-4 bg-card border border-border rounded-lg text-center hover:border-primary hover:bg-primary/5 transition-all duration-300"
                         >
                           <div className="text-3xl mb-2">{tool.emoji}</div>
-                          <p className="text-sm font-medium text-foreground">{tool.name}</p>
+                          <p className="text-sm font-medium text-foreground">
+                            {tool.name}
+                          </p>
                         </div>
                       ))}
                     </div>

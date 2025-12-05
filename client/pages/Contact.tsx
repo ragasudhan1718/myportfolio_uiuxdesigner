@@ -37,8 +37,16 @@ export default function Contact() {
   ];
 
   const socialLinks = [
-    { icon: Linkedin, href: "https://www.linkedin.com/in/ragasudhan-r-03b2aa235?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app", label: "LinkedIn" },
-    { icon: Github, href: "https://github.com/ragasudhan1718", label: "GitHub" },
+    {
+      icon: Linkedin,
+      href: "https://www.linkedin.com/in/ragasudhan-r-03b2aa235?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+      label: "LinkedIn",
+    },
+    {
+      icon: Github,
+      href: "https://github.com/ragasudhan1718",
+      label: "GitHub",
+    },
   ];
 
   return (
