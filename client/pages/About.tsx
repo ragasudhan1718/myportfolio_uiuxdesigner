@@ -101,16 +101,75 @@ export default function About() {
                 </div>
 
                 <div>
-                  <h3 className="text-xl font-bold mb-3">Key Skills</h3>
-                  <div className="flex flex-wrap gap-2">
-                    {["Figma", "Adobe Illustrator", "HTML/CSS", "JavaScript", "UI Design", "UX Research", "Prototyping", "Responsive Design", "Design Systems", "Generative AI"].map((skill) => (
-                      <span
-                        key={skill}
-                        className="px-4 py-2 bg-primary/10 border border-primary/30 text-primary rounded-full text-sm font-medium"
-                      >
-                        {skill}
-                      </span>
-                    ))}
+                  <h3 className="text-xl font-bold mb-6">Tools & Technologies</h3>
+
+                  {/* Design Tools */}
+                  <div className="mb-8">
+                    <h4 className="text-primary font-semibold mb-4">Design</h4>
+                    <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
+                      {[
+                        { name: "Figma", emoji: "🎨" },
+                        { name: "Adobe Illustrator", emoji: "🖌️" },
+                        { name: "Adobe Photoshop", emoji: "📸" },
+                        { name: "Adobe XD", emoji: "✏️" },
+                        { name: "Protopie", emoji: "🔧" },
+                        { name: "FigJam", emoji: "📝" },
+                      ].map((tool) => (
+                        <div
+                          key={tool.name}
+                          className="p-4 bg-card border border-border rounded-lg text-center hover:border-primary hover:bg-primary/5 transition-all duration-300"
+                        >
+                          <div className="text-3xl mb-2">{tool.emoji}</div>
+                          <p className="text-sm font-medium text-foreground">{tool.name}</p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* UI/UX & Frontend */}
+                  <div className="mb-8">
+                    <h4 className="text-primary font-semibold mb-4">UI/UX & Frontend</h4>
+                    <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
+                      {[
+                        { name: "HTML/CSS", emoji: "💻" },
+                        { name: "JavaScript", emoji: "⚙️" },
+                        { name: "Responsive Design", emoji: "📱" },
+                        { name: "UI Design", emoji: "🎯" },
+                        { name: "UX Research", emoji: "🔍" },
+                        { name: "Design Systems", emoji: "🏗️" },
+                      ].map((tool) => (
+                        <div
+                          key={tool.name}
+                          className="p-4 bg-card border border-border rounded-lg text-center hover:border-primary hover:bg-primary/5 transition-all duration-300"
+                        >
+                          <div className="text-3xl mb-2">{tool.emoji}</div>
+                          <p className="text-sm font-medium text-foreground">{tool.name}</p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* Other Tools */}
+                  <div>
+                    <h4 className="text-primary font-semibold mb-4">Other Skills</h4>
+                    <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
+                      {[
+                        { name: "Prototyping", emoji: "🎬" },
+                        { name: "Generative AI", emoji: "🤖" },
+                        { name: "Typography", emoji: "🔤" },
+                        { name: "Color Theory", emoji: "🎨" },
+                        { name: "User Testing", emoji: "👥" },
+                        { name: "Problem Solving", emoji: "💡" },
+                      ].map((tool) => (
+                        <div
+                          key={tool.name}
+                          className="p-4 bg-card border border-border rounded-lg text-center hover:border-primary hover:bg-primary/5 transition-all duration-300"
+                        >
+                          <div className="text-3xl mb-2">{tool.emoji}</div>
+                          <p className="text-sm font-medium text-foreground">{tool.name}</p>
+                        </div>
+                      ))}
+                    </div>
                   </div>
                 </div>
               </div>
