@@ -1,18 +1,21 @@
-import type { Config } from "tailwindcss";
+import typography from '@tailwindcss/typography';
+import animate from 'tailwindcss-animate';
 
 export default {
-  darkMode: ["class"],
-  content: ["./client/**/*.{ts,tsx}"],
-  prefix: "",
-  theme: {
-    container: {
-      center: true,
-      padding: "2rem",
-      screens: {
-        "2xl": "1400px",
-      },
-    },
-    extend: {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: { 
+    extend: {},
+  },
+  plugins: [
+    typography,
+    animate
+  ],
+};
+
+    /*extend: {
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
@@ -113,4 +116,4 @@ export default {
     },
   },
   plugins: [require("tailwindcss-animate")],
-} satisfies Config;
+} satisfies Config;*/
