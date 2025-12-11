@@ -59,35 +59,39 @@ execSync("npx gh-pages -d dist", { stdio: "inherit" });
 
 console.log("Deployment complete!");*/
 
-// deploy.js
 import { execSync } from "child_process";
 
-function run(cmd) {
+function run(command) {
   try {
-    console.log(`Running: ${cmd}`);
-    execSync(cmd, { stdio: "inherit" });
+    console.log(`Running: ${command}`);
+    execSync(command, { stdio: "inherit" });
   } catch (err) {
-    return false;
+    console.error(`Error executing command: ${command}`);
+    process.exit(1);
   }
-  return true;
 }
 
-// Step 1: Stash any local changes
-console.log("Stashing local changes (if any)...");
-const hasStash = run("git stash push -m 'Temporary stash before deploy' || echo 'No changes to stash'");
+console.log("Step 1: Install missing dependencies...");
+run("npm install react react-dom vite typescript @vitejs/plugin-react-swc tailwindcss postcss autoprefixer gh-pages dotenv express zod --save-dev");
 
-// Step 2: Build the project
-console.log("Building project...");
+console.log("Step 2: Stash uncommitted changes (if any)...");
+try {
+  execSync("git stash push -u", { stdio: "inherit" });
+} catch (err) {
+  console.log("No changes to stash.");
+}
+
+console.log("Step 3: Build the project...");
 run("npm run build");
 
-// Step 3: Deploy dist folder using gh-pages
-console.log("Deploying to GitHub Pages...");
+console.log("Step 4: Deploy to GitHub Pages...");
 run("npx gh-pages -d dist -b gh-pages");
 
-// Step 4: Restore local changes if any
-if (hasStash) {
-  console.log("Restoring local changes...");
-  run("git stash pop || echo 'No stash to pop'");
+console.log("Step 5: Restore stashed changes...");
+try {
+  execSync("git stash pop", { stdio: "inherit" });
+} catch (err) {
+  console.log("No stashed changes to restore.");
 }
 
-console.log("✅ Deployment complete! Your GitHub Pages site is updated.");
+console.log("✅ Deployment complete! Your site should be live.");

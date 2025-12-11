@@ -4,11 +4,11 @@
   "type": "module",
   "homepage": "https://ragasudhan1718.github.io/myportfolio_uiuxdesigner",
   "scripts": {
-    "build": "vite build",
-    "build:client": "vite build",
-    "predeploy": "npm run build:client",
-    "deploy": "gh-pages -d dist -b gh-pages"
-  },
+  "build": "vite build",
+  "build:client": "vite build",
+  "deploy": "node deploy.js"
+}
+,
   "dependencies": {
     "dotenv": "^17.2.1",
     "express": "^5.1.0",
